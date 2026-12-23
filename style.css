@@ -1,0 +1,1923 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101827;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.navbar h2 span {
+    color: #2563EB;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.tag {
+    color: #3B82F6;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #3B82F6;
+}
+
+.description {
+    color: #AAB4C5;
+    max-width: 550px;
+    margin: 25px auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563EB;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.products {
+    text-align: center;
+    padding: 70px 8%;
+}
+
+.product-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.product-card {
+    background: #1E293B;
+    padding: 35px;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+will-change: transform;
+    max-width: 350px;
+}
+
+.product-card p {
+    color: #AAB4C5;
+    margin-top: 15px;
+    line-height: 1.6;
+}
+/* PREMIUM PRODUCT CARD ANIMATION */
+
+.product-card {
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: #38BDF8;
+    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.18);
+}
+/* PRODUCT IMAGE HOVER ZOOM */
+
+.product-card img {
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.06);
+}
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #AAB4C5;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 20px;
+    }
+
+    .nav-links a {
+        margin-left: 10px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .product-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/* PREMIUM TAPMITRA UPGRADES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at 50% 35%,
+        #172b50 0%, #101827 48%, #080d18 100%);
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(10, 17, 31, 0.88);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.navbar h2 {
+    letter-spacing: 1px;
+}
+
+/* Hero */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Button */
+.btn {
+    transition: 0.3s ease;
+    box-shadow: 0 5px 25px rgba(37, 99, 235, 0.25);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 35px rgba(37, 99, 235, 0.45);
+}
+
+/* Product Cards */
+.product-card {
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #3B82F6;
+    box-shadow: 0 12px 35px rgba(37, 99, 235, 0.15);
+}
+/* ===== TAPMITRA PRODUCT SHOWCASE ===== */
+
+.products {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.products > h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+    color: white;
+}
+
+.products > h2 span {
+    color: #38bdf8;
+}
+
+.section-description {
+    color: #94a3b8;
+    margin-bottom: 55px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.product-card {
+    background: rgba(255,255,255,0.045);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 22px;
+    text-align: left;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.product-visual {
+    height: 220px;
+    background: linear-gradient(145deg, #172b50, #080d18);
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.nfc-card {
+    width: 220px;
+    height: 135px;
+    background: linear-gradient(135deg, #242424, #050505);
+    border: 1px solid #555;
+    border-radius: 12px;
+    padding: 18px;
+    color: white;
+    box-shadow: 0 15px 35px #000;
+    transform: rotate(-8deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.nfc-card span {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.nfc-chip {
+    font-size: 35px;
+    color: #38bdf8;
+    text-align: right;
+}
+
+.nfc-card small {
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.white-card {
+    background: linear-gradient(135deg, #fff, #cbd5e1);
+    color: #101827;
+    transform: rotate(8deg);
+}
+
+.review-stand {
+    width: 145px;
+    height: 175px;
+    background: linear-gradient(145deg, #1e293b, #020617);
+    border: 1px solid #64748b;
+    border-radius: 12px;
+    padding: 15px 8px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 15px 30px #000;
+}
+
+.review-stand > span {
+    color: #facc15;
+    font-size: 11px;
+}
+
+.review-stand h3 {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+.tap-icon {
+    font-size: 35px;
+    color: #38bdf8;
+}
+
+.review-stand small {
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.product-type {
+    color: #38bdf8;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.product-card h3 {
+    color: white;
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.product-card > p:not(.product-type) {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.product-card .btn {
+    display: inline-block;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .products {
+        padding: 75px 6%;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+}
+/* ==============================
+   TAPMITRA - PREMIUM PRODUCTS
+============================== */
+
+.products {
+    padding: 100px 8%;
+    text-align: center;
+    background: #080d18;
+}
+
+.products h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    color: #ffffff;
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+.products h2 span {
+    color: #5b9cff;
+}
+
+.section-description {
+    color: #aab4c5;
+    font-size: 16px;
+    max-width: 550px;
+    margin: 20px auto 55px;
+    line-height: 1.7;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.product-card {
+    background: linear-gradient(145deg, #111c30, #0b1220);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 25px;
+    text-align: left;
+    transition: all 0.35s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: perspective(1000px) translateY(-10px) rotateX(3deg) rotateY(-3deg);
+    border-color: #428cff;
+    box-shadow: 0 15px 40px rgba(45, 120, 255, 0.15);
+}
+
+.product-visual {
+    height: 230px;
+    background: radial-gradient(circle, #263b5e, #101a2c);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+/* NFC CARD DESIGN */
+
+.nfc-card {
+    width: 220px;
+    height: 135px;
+    background: linear-gradient(135deg, #202b3d, #05080e);
+    border: 1px solid #64748b;
+    border-radius: 12px;
+    padding: 18px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    transform: rotate(-8deg);
+    transition: 0.4s ease;
+}
+
+.nfc-card span {
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nfc-chip {
+    font-size: 28px;
+    color: #65a5ff;
+}
+
+.nfc-card small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #aab4c5;
+}
+
+.product-card:hover .nfc-card {
+    transform: rotate(0deg) scale(1.06);
+}
+
+/* PREMIUM WHITE CARD */
+
+.white-card {
+    background: linear-gradient(135deg, #ffffff, #cbd5e1);
+    color: #101827;
+    border: 1px solid #ffffff;
+}
+
+.white-card .nfc-chip {
+    color: #1d4ed8;
+}
+
+.white-card small {
+    color: #334155;
+}
+
+/* REVIEW STAND */
+
+.review-stand {
+    width: 135px;
+    height: 190px;
+    background: linear-gradient(145deg, #27364d, #080d18);
+    border: 1px solid #718096;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 12px;
+    color: white;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    transition: 0.4s ease;
+}
+
+.review-stand span {
+    color: #fbbf24;
+    font-size: 11px;
+}
+
+.review-stand h3 {
+    font-size: 17px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.tap-icon {
+    font-size: 35px;
+    color: #60a5fa;
+}
+
+.review-stand small {
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.product-card:hover .review-stand {
+    transform: scale(1.05);
+}
+
+/* PRODUCT TEXT */
+
+.product-type {
+    color: #60a5fa;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    color: white;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.product-card > p:not(.product-type) {
+    color: #aab4c5;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.product-card .btn {
+    display: inline-block;
+    font-size: 13px;
+    padding: 12px 18px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .product-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .products {
+        padding: 75px 6%;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .product-card {
+        padding: 20px;
+    }
+
+    .product-visual {
+        height: 210px;
+    }
+}
+* PRODUCT PRICING */
+
+.product-price {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 800;
+    margin: 12px 0;
+    letter-spacing: 0.5px;
+}
+
+.product-price::before {
+    content: "Starting at ";
+    font-size: 12px;
+    color: #60a5fa;
+    font-weight: 500;
+}
+/* ===== TAPMITRA PREMIUM FOOTER ===== */
+
+#contact {
+    margin-top: 80px;
+    padding: 65px 20px 25px;
+    background: linear-gradient(
+        135deg,
+        #111827,
+        #080d18
+    );
+    border-top: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+}
+
+#contact .footer-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+#contact h2 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+#contact h3 {
+    font-size: 24px;
+    color: #ffffff;
+    margin: 30px 0 12px;
+}
+
+#contact p {
+    color: #aab4c5;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 10px auto;
+}
+
+#contact .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 25px;
+    background: #16a34a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+#contact .btn:hover {
+    background: #15803d;
+    transform: translateY(-3px);
+}
+
+#contact .footer-bottom {
+    margin-top: 45px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+#contact .footer-bottom p {
+    font-size: 12px;
+    color: #778399;
+}
+
+@media (max-width: 600px) {
+    #contact {
+        padding: 45px 18px 20px;
+    }
+
+    #contact h2 {
+        font-size: 27px;
+    }
+
+    #contact h3 {
+        font-size: 21px;
+    }
+}
+/* TAPMITRA Premium Email Button */
+
+.email-btn {
+    background: linear-gradient(135deg, #2563eb, #06b6d4);
+    color: #ffffff;
+    margin-left: 10px;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.email-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
+    background: linear-gradient(135deg, #1d4ed8, #0891b2);
+}
+/* TAPMITRA Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    .products {
+        padding: 50px 20px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .product-card {
+        width: 100%;
+    }
+
+    .footer-content {
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    .btn {
+        max-width: 100%;
+    }
+
+    .email-btn {
+        margin-left: 5px;
+    }
+}
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+/* PREMIUM NAVIGATION MENU */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 7%;
+    background: rgba(5, 15, 35, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar h2 span {
+    color: #00c8ff;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #00c8ff;
+}
+/* MOBILE NAVBAR */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+/* PREMIUM HAMBURGER MENU */
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 26px;
+    height: 3px;
+    background: #00c8ff;
+    margin: 5px 0;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+/* MOBILE MENU */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        position: sticky;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #07152e;
+        flex-direction: column;
+        gap: 22px;
+        padding: 22px 0;
+        text-align: center;
+        border-top: 1px solid #00c8ff;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+/* PREMIUM NAVBAR HOVER EFFECT */
+
+.nav-links a {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background: #00cfff;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+/* PREMIUM STICKY NAVBAR */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+/* TAPMITRA PREMIUM HERO UPGRADE */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            rgba(0, 207, 255, 0.13),
+            transparent 65%
+        );
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero .tag {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero .description {
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hero .btn {
+    transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 207, 255, 0.25);
+}
+/* PREMIUM SCROLL REVEAL */
+
+body.reveal-ready .product-card {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+body.reveal-ready .product-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+body.reveal-ready .product-card.is-visible:hover {
+    transform: translateY(-10px);
+}
+/* PREMIUM WHATSAPP BUTTON */
+
+.whatsapp-btn {
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.25);
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.whatsapp-btn:hover {
+    background: linear-gradient(135deg, #20e66b, #0d997c);
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-btn:active {
+    transform: scale(0.96);
+}
+.footer-content .btn {
+    vertical-align: middle;
+}
+/* TAPMITRA FLOATING WHATSAPP BUTTON */
+
+.floating-whatsapp {
+    position: fixed;
+    right: 28px;
+    bottom: 28px;
+    width: 62px;
+    height: 62px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: #ffffff;
+
+    border-radius: 50%;
+    text-decoration: none;
+
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
+
+    z-index: 9999;
+    transition: all 0.35s ease;
+
+    animation: whatsappPulse 2.5s infinite, whatsappFloat 3s ease-in-out infinite;
+}
+
+.floating-whatsapp:hover {
+    transform: translateY(-6px) scale(1.08);
+    box-shadow: 0 0 15px rgba(37, 211, 102, 0.7),
+            0 0 30px rgba(37, 211, 102, 0.5),
+            0 12px 35px rgba(37, 211, 102, 0.4);
+}
+.floating-whatsapp::after {
+    content: "Chat with us on WhatsApp";
+    position: absolute;
+    right: 75px;
+    top: 50%;
+    transform: translateY(-50%) translateX(10px);
+
+    background: #10251c;
+    color: #ffffff;
+
+    padding: 12px 18px;
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    pointer-events: none;
+}
+
+.floating-whatsapp:hover::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(-50%) translateX(0);
+}
+.floating-whatsapp::after {
+    border: 1px solid rgba(37, 211, 102, 0.35);
+    letter-spacing: 0.3px;
+}
+
+.floating-whatsapp svg {
+    transition: transform 0.35s ease;
+}
+
+.floating-whatsapp:hover svg {
+    transform: rotate(-12deg) scale(1.12);
+}
+.floating-whatsapp:active {
+    transform: translateY(-2px) scale(0.94);
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4);
+}
+
+@keyframes whatsappPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+    }
+
+    70% {
+        box-shadow: 0 0 0 14px rgba(37, 211, 102, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+    }
+}
+@keyframes whatsappFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .floating-whatsapp {
+        width: 55px;
+        height: 55px;
+        right: 18px;
+        bottom: 18px;
+    }
+}
+/* WhatsApp Welcome Popup */
+.whatsapp-welcome {
+    position: fixed;
+    bottom: 105px;
+    right: 25px;
+    background: #ffffff;
+    color: #222;
+    padding: 18px 22px;
+    width: 260px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    z-index: 9998;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: all 0.35s ease;
+}
+
+.whatsapp-welcome p {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.whatsapp-welcome span {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.welcome-close {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+}
+
+/* Popup Animation */
+.whatsapp-welcome.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .whatsapp-welcome {
+        right: 15px;
+        bottom: 95px;
+        width: 230px;
+    }
+}
+/* Premium WhatsApp Popup Chat Button */
+.welcome-chat-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 14px;
+    padding: 11px 15px;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.25);
+}
+
+.welcome-chat-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(37, 211, 102, 0.4);
+    background: linear-gradient(135deg, #128C7E, #075E54);
+}
+@media (max-width: 768px) {
+    .floating-whatsapp::after {
+        display: none;
+    }
+}
+/* Premium Scroll To Top Button */
+.scroll-to-top {
+    position: fixed;
+    bottom: 100px;
+    right: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #25d366, #128c7e);
+    color: #ffffff;
+
+    border: none;
+    border-radius: 50%;
+
+    cursor: pointer;
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: all 0.35s ease;
+
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
+}
+
+.scroll-to-top svg {
+    width: 23px;
+    height: 23px;
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-to-top:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+}
+/* TAPMITRA Premium Preloader */
+#preloader {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #071b13;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+#preloader.fade-out {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-content {
+    text-align: center;
+}
+
+.loader-content h1 {
+    color: #25d366;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.loader-bar {
+    width: 180px;
+    height: 4px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.loader-bar span {
+    display: block;
+    width: 40%;
+    height: 100%;
+    background: #25d366;
+    border-radius: 10px;
+    animation: loadingMove 1.2s ease-in-out infinite;
+}
+
+.loader-content p {
+    color: #b8c9bf;
+    font-size: 13px;
+    margin-top: 18px;
+    letter-spacing: 1px;
+}
+
+@keyframes loadingMove {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(350%);
+    }
+}
+/* PREMIUM SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* Premium Product Stagger Animation */
+
+.product-card.reveal:nth-child(1) {
+    transition-delay: 0.1s;
+}
+
+.product-card.reveal:nth-child(2) {
+    transition-delay: 0.3s;
+}
+
+.product-card.reveal:nth-child(3) {
+    transition-delay: 0.5s;
+}
+/* TAPMITRA Premium Product Glow */
+
+.product-card:hover .product-visual {
+    transform: scale(1.04);
+    box-shadow: 0 0 25px rgba(66, 200, 255, 0.25);
+    transition: all 0.4s ease;
+}
+/* Premium Product Floating Animation */
+
+.product-card img {
+    animation: productFloat 4s ease-in-out infinite;
+}
+
+@keyframes productFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+/* Premium Button Shine Effect */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(255, 255, 255, 0.35),
+        transparent
+    );
+    transition: left 0.6s ease;
+}
+
+.btn:hover::before {
+    left: 150%;
+}
+/* PREMIUM SECTION HEADING ANIMATION */
+
+.section-heading {
+    position: relative;
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.section-heading.show-heading {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Animated Gradient Underline */
+
+.section-heading::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 0;
+    height: 3px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    transition: width 0.8s ease 0.3s;
+}
+
+.section-heading.show-heading::after {
+    width: 65%;
+}
+/* PREMIUM PRODUCT VISUAL REVEAL */
+
+.product-visual {
+    opacity: 0;
+    transform: translateY(35px) scale(0.95);
+    transition: opacity 0.9s ease,
+                transform 0.9s ease;
+}
+
+.product-visual.visual-revealed {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}
+/* PREMIUM STICKY NAVBAR EFFECT */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background 0.4s ease,
+                backdrop-filter 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+/* Navbar glass effect on scroll */
+.navbar.scrolled {
+    background: rgba(10, 10, 10, 0.82);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+/* PREMIUM CUSTOM CURSOR */
+
+.custom-cursor {
+    width: 12px;
+    height: 12px;
+    background: #00e5ff;
+    border-radius: 50%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 99999;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 15px #00e5ff,
+                0 0 30px #00e5ff;
+}
+
+.cursor-trail {
+    width: 35px;
+    height: 35px;
+    border: 1px solid rgba(0, 229, 255, 0.6);
+    border-radius: 50%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 99998;
+    transform: translate(-50%, -50%);
+    transition: transform 0.12s ease;
+}
+
+/* Hide custom cursor on touch devices */
+
+@media (hover: none), (max-width: 768px) {
+    .custom-cursor,
+    .cursor-trail {
+        display: none;
+    }
+}
+/* INTERACTIVE CURSOR HOVER EFFECT */
+
+.custom-cursor.hovering {
+    width: 22px;
+    height: 22px;
+    background: rgba(0, 229, 255, 0.35);
+    box-shadow: 0 0 20px #00e5ff,
+                0 0 40px #00e5ff;
+}
+
+.cursor-trail.hovering {
+    width: 55px;
+    height: 55px;
+    border-color: #00e5ff;
+    background: rgba(0, 229, 255, 0.05);
+}
+
+.custom-cursor,
+.cursor-trail {
+    transition: width 0.25s ease,
+                height 0.25s ease,
+                background 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+}
+/* PREMIUM BUTTON CLICK RIPPLE */
+
+.btn,
+button {
+    position: relative;
+    overflow: hidden;
+}
+
+.ripple-effect {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.45);
+    transform: scale(0);
+    animation: rippleAnimation 0.65s linear;
+    pointer-events: none;
+}
+
+@keyframes rippleAnimation {
+    to {
+        transform: scale(4);
+        opacity: 0;
+    }
+}
+/* PREMIUM NFC CARD IMAGE TILT */
+
+.nfc-card {
+    transform-style: preserve-3d;
+    transition: transform 0.2s ease,
+                box-shadow 0.3s ease;
+    will-change: transform;
+}
+
+.nfc-card:hover {
+    box-shadow: 0 20px 45px rgba(0, 229, 255, 0.25);
+}
+/* ===================================
+   TAPMITRA - PREMIUM NFC CARD SHINE
+=================================== */
+
+.nfc-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Premium Shine Reflection */
+.nfc-card::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -150%;
+    width: 70%;
+    height: 300%;
+
+    background: linear-gradient(
+        115deg,
+        transparent 20%,
+        rgba(255, 255, 255, 0.03) 35%,
+        rgba(255, 255, 255, 0.22) 50%,
+        rgba(255, 255, 255, 0.04) 65%,
+        transparent 80%
+    );
+
+    transform: rotate(25deg);
+    transition: left 0.8s ease;
+    pointer-events: none;
+    z-index: 5;
+}
+
+/* Shine on Hover */
+.nfc-card:hover::after {
+    left: 150%;
+}
+/* ==================================
+   TAPMITRA - INTERACTIVE LIGHT TRACKING
+================================== */
+
+.nfc-card {
+    background-image:
+        radial-gradient(
+            circle at 50% 50%,
+            rgba(255, 255, 255, 0.13),
+            transparent 55%
+        ),
+        linear-gradient(
+            145deg,
+            #252525,
+            #080808 65%,
+            #1c1c1c
+        );
+    background-blend-mode: screen, normal;
+}
+/* ==================================
+   TAPMITRA - NFC PREMIUM BORDER GLOW
+================================== */
+
+.nfc-card {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow:
+        0 0 12px rgba(255, 255, 255, 0.08),
+        0 0 25px rgba(0, 180, 255, 0.08);
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.nfc-card:hover {
+    border-color: rgba(0, 200, 255, 0.65);
+    box-shadow:
+        0 0 12px rgba(0, 200, 255, 0.25),
+        0 0 30px rgba(0, 200, 255, 0.18),
+        0 0 50px rgba(0, 200, 255, 0.10);
+}
+/* ==================================
+   TAPMITRA - ANIMATED NFC CHIP GLOW
+================================== */
+
+.nfc-chip {
+    position: relative;
+    z-index: 6;
+    animation: nfcChipGlow 2.5s ease-in-out infinite;
+}
+
+@keyframes nfcChipGlow {
+    0%, 100% {
+        text-shadow:
+            0 0 5px rgba(0, 200, 255, 0.3),
+            0 0 10px rgba(0, 200, 255, 0.2);
+    }
+
+    50% {
+        text-shadow:
+            0 0 10px rgba(0, 200, 255, 0.9),
+            0 0 20px rgba(0, 200, 255, 0.7),
+            0 0 30px rgba(0, 200, 255, 0.4);
+    }
+}
+/* ==================================
+   TAPMITRA - NFC 3D DEPTH SHADOW
+================================== */
+
+.nfc-card {
+    box-shadow:
+        0 15px 25px rgba(0, 0, 0, 0.35),
+        0 25px 50px rgba(0, 0, 0, 0.20),
+        0 0 20px rgba(0, 180, 255, 0.08);
+}
+
+.nfc-card:hover {
+    box-shadow:
+        0 25px 35px rgba(0, 0, 0, 0.45),
+        0 35px 65px rgba(0, 0, 0, 0.30),
+        0 0 30px rgba(0, 180, 255, 0.15);
+}
+/* ==================================
+   TAPMITRA - METALLIC CARD TEXTURE
+================================== */
+
+.nfc-card {
+    background-image:
+        repeating-linear-gradient(
+            115deg,
+            rgba(255, 255, 255, 0.025) 0px,
+            rgba(255, 255, 255, 0.025) 1px,
+            transparent 1px,
+            transparent 4px
+        ),
+        linear-gradient(
+            145deg,
+            #292929,
+            #090909 55%,
+            #202020
+        );
+}
+/* ==================================
+   TAPMITRA - HOLOGRAPHIC REFLECTION
+================================== */
+
+.nfc-card {
+    background-blend-mode: screen, normal, normal;
+}
+
+.nfc-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: 4;
+
+    background: linear-gradient(
+        125deg,
+        transparent 15%,
+        rgba(255, 0, 128, 0.08) 30%,
+        rgba(0, 200, 255, 0.12) 45%,
+        rgba(180, 0, 255, 0.10) 60%,
+        transparent 80%
+    );
+
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.nfc-card:hover::before {
+    opacity: 1;
+}
+/* ==================================
+   TAPMITRA - PREMIUM EDGE LIGHTING
+================================== */
+
+.nfc-card {
+    outline: 1px solid rgba(0, 200, 255, 0.12);
+    outline-offset: -2px;
+}
+
+.nfc-card:hover {
+    outline-color: rgba(0, 200, 255, 0.75);
+
+    box-shadow:
+        0 0 8px rgba(0, 200, 255, 0.35),
+        0 0 18px rgba(0, 200, 255, 0.20),
+        0 0 35px rgba(0, 200, 255, 0.12),
+        0 25px 35px rgba(0, 0, 0, 0.35);
+}
+/* ==================================
+   TAPMITRA - PREMIUM GLASS REFLECTION
+================================== */
+
+.nfc-card {
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.nfc-card:hover {
+    filter: brightness(1.08);
+}
+/* ==================================
+   TAPMITRA - LUXURY GOLD BRANDING
+================================== */
+
+.nfc-card > span:first-child {
+    color: #D4AF37 !important;
+
+    font-weight: 800;
+    letter-spacing: 3px;
+
+    text-shadow:
+        0 0 5px rgba(212, 175, 55, 0.5),
+        0 0 12px rgba(212, 175, 55, 0.3),
+        0 0 22px rgba(212, 175, 55, 0.15);
+}
+/* UPGRADE 29 - PREMIUM GOLDEN NFC CHIP GLOW */
+
+.premium-nfc-card .nfc-chip {
+    color: #FFD700 !important;
+    text-shadow:
+        0 0 5px #FFD700,
+        0 0 10px #FFC107,
+        0 0 20px #FFB300,
+        0 0 30px rgba(255, 193, 7, 0.8);
+
+    animation: goldenChipGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes goldenChipGlow {
+    from {
+        text-shadow:
+            0 0 5px #FFD700,
+            0 0 10px #FFC107,
+            0 0 15px rgba(255, 193, 7, 0.6);
+    }
+
+    to {
+        text-shadow:
+            0 0 10px #FFD700,
+            0 0 20px #FFC107,
+            0 0 35px #FFB300,
+            0 0 45px rgba(255, 193, 7, 0.9);
+    }
+}
+/* UPGRADE - SILVER BUSINESS CARD BRANDING */
+
+.business-nfc-card > span {
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #c0c0c0 25%,
+        #ffffff 45%,
+        #808080 65%,
+        #f5f5f5 85%,
+        #ffffff 100%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        0 0 5px rgba(220, 220, 220, 0.4),
+        0 0 12px rgba(192, 192, 192, 0.3);
+}
+/* UPGRADE 30 - LUXURY SMART REVIEW STAND */
+
+.review-stand {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        145deg,
+        #172554,
+        #0c1b3a,
+        #020617
+    );
+
+    border: 1px solid rgba(56, 189, 248, 0.8);
+
+    box-shadow:
+        0 0 12px rgba(56, 189, 248, 0.35),
+        0 0 25px rgba(14, 165, 233, 0.2),
+        0 15px 30px #000;
+
+    transition: all 0.4s ease;
+}
+
+/* Golden Star Glow */
+
+.review-stand > span {
+    color: #FFD700;
+
+    text-shadow:
+        0 0 5px #FFD700,
+        0 0 12px rgba(255, 193, 7, 0.8);
+}
+
+/* Premium Heading */
+
+.review-stand h3 {
+    text-shadow:
+        0 0 8px rgba(255, 255, 255, 0.25);
+}
+
+/* Cyan NFC Tap Glow */
+
+.review-stand .tap-icon {
+    color: #38bdf8;
+
+    text-shadow:
+        0 0 8px #38bdf8,
+        0 0 18px #0ea5e9,
+        0 0 30px rgba(56, 189, 248, 0.8);
+
+    animation: reviewTapGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes reviewTapGlow {
+    from {
+        text-shadow:
+            0 0 5px #38bdf8,
+            0 0 12px #0ea5e9;
+    }
+
+    to {
+        text-shadow:
+            0 0 12px #38bdf8,
+            0 0 25px #0ea5e9,
+            0 0 35px #38bdf8;
+    }
+}
+
+/* Review Instruction */
+
+.review-stand small {
+    color: #bae6fd;
+    text-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
+}
+
+/* Luxury Hover */
+
+.review-stand:hover {
+    transform: translateY(-6px) scale(1.04);
+
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 0 18px rgba(56, 189, 248, 0.6),
+        0 0 35px rgba(14, 165, 233, 0.35),
+        0 20px 40px #000;
+}
+/* Google Logo - Review Stand */
+.google-logo {
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    line-height: 1;
+}
+
+.google-logo span {
+    background: conic-gradient(
+        from -45deg,
+        #4285F4 0deg 90deg,
+        #34A853 90deg 180deg,
+        #FBBC05 180deg 270deg,
+        #EA4335 270deg 360deg
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+/* UPGRADE 31 - Review Stand Glass Shine */
+
+.review-stand {
+    position: relative;
+    overflow: hidden;
+}
+
+.review-stand::after {
+    content: "";
+    position: absolute;
+    top: -100%;
+    left: -60%;
+    width: 50%;
+    height: 300%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.16),
+        transparent
+    );
+    transform: rotate(25deg);
+    animation: reviewGlassShine 5s ease-in-out infinite;
+    pointer-events: none;
+}
+
+@keyframes reviewGlassShine {
+    0%, 65% {
+        left: -60%;
+    }
+    100% {
+        left: 150%;
+    }
+}
